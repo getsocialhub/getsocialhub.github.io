@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Social Hub for Android</title>
-<meta name="claude:search" content="Product website for Social Hub, a $1.99 Android app that puts YouTube, TikTok, Instagram, X, Facebook, Discord and Reddit on one home screen. Visitors see real screenshots, read what the app does and follow a button to buy it on Google Play. Bold electric blue landing page with phone pictures. Also: app landing page, promo site, social media manager app.">
+<meta name="claude:search" content="Product website for Social Hub, a $1.99 Android app that puts YouTube, TikTok, Instagram, X, Facebook, Discord and Reddit on one home screen. Visitors see real screenshots, read what the app does, download a free picture tour as an APK, and follow a button to buy the full app on Google Play. Bold electric blue landing page with phone pictures. Also: app landing page, promo site, social media manager app.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Social Hub puts YouTube, TikTok, Instagram, X, Facebook, Discord and Reddit on one Android home screen. Write a post once and share it everywhere. $1.99, pay once.">
 <meta property="og:type" content="website">
@@ -41,6 +41,8 @@ nav .home{gap:10px;font-weight:800;font-size:20px;margin-right:auto}
 .hero .say{display:grid;gap:22px;justify-items:start;padding-block:32px 56px}
 .hero .say p{font-size:20px;max-width:30em}
 .hero small{font-size:16px;color:#e4e2ff}
+.try{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:18px;text-underline-offset:5px}
+.night .steps{align-content:start}
 .trio{height:clamp(380px,46vw,590px);position:relative;overflow:hidden}
 .trio .phone{position:absolute;width:47%}
 .trio .phone:nth-child(1){left:0;top:19%}.trio .phone:nth-child(2){right:0;top:27%}.trio .phone:nth-child(3){left:25%;top:5%}
@@ -75,13 +77,14 @@ footer{background:var(--night);color:#cbc5de;font-size:15px;padding-block:28px}
 </head>
 <body>
 <header class="blue"><div class="in">
-<nav aria-label="Main"><a class="home" href="#top" id="top"><img src="img/logo.webp" alt="" width="640" height="640">Social Hub</a><a class="opt" href="#post">Mega Post</a><a class="opt" href="#control">Limits and privacy</a><a class="opt" href="#questions">Questions</a><a href="#buy">$1.99</a></nav>
+<nav aria-label="Main"><a class="home" href="#top" id="top"><img src="img/logo.webp" alt="" width="640" height="640">Social Hub</a><a class="opt" href="#post">Mega Post</a><a class="opt" href="#control">Limits and privacy</a><a class="opt" href="#tour">Free tour</a><a class="opt" href="#questions">Questions</a><a href="#buy">$1.99</a></nav>
 <div class="hero">
 <div class="say">
 <h1>All your social apps. One home.</h1>
 <p>YouTube, TikTok, Instagram, X, Facebook, Discord and Reddit sit side by side. Tap a tile and the site opens inside Social Hub.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.socialhub">Get Social Hub for $1.99</a>
 <small>For Android. Pay once, no subscription.</small>
+<a class="try" href="#tour">Not sure yet? Try the free tour</a>
 </div>
 <div class="trio">
 <div class="phone"><img src="img/shot_light.webp" width="864" height="1726" alt="Social Hub home screen in the light theme"></div>
@@ -110,7 +113,11 @@ footer{background:var(--night);color:#cbc5de;font-size:15px;padding-block:28px}
 <h2>What changes on day one</h2>
 <div class="swap"><div><s>Seven apps to jump between</s><b>One home screen for all of them</b></div><div><s>Writing the same post again and again</s><b>One post, written once</b></div><div><s>A separate time limit for every app</s><b>One daily limit for everything</b></div><div><s>Anyone holding your phone can look</s><b>One passcode locks it all</b></div></div>
 </div></section>
-<section class="band" id="questions" style="padding-top:0"><div class="in">
+<section class="night band" id="tour"><div class="in split">
+<div class="say" style="justify-items:start"><h2>Try the free tour first</h2><p>Social Hub Light is a free picture tour. Swipe through 11 slides to see what the full app does. It doesn’t open your networks or post for you; that’s what the full app is for.</p><a class="btn" href="download/SocialHubLight.apk" download>Download the free tour</a><small>Version 1.0.1, APK file, 4.1 MB. Needs Android 7.0 or newer. Asks for no permissions and never goes online.</small></div>
+<ul class="steps"><li><b>Download it on your Android phone</b>Social Hub Light isn’t on Google Play, so you get it here.</li><li><b>Open the file</b>Android may warn you about apps from outside Google Play and ask you to allow installs from your browser.</li><li><b>Tap Install, then swipe</b>You can turn that browser setting off again afterwards.</li></ul>
+</div></section>
+<section class="band" id="questions"><div class="in">
 <h2 style="margin-bottom:28px">Good to know before you buy</h2>
 <details open><summary>Is there a subscription?</summary><p>No. You pay $1.99 once. The price may vary by country.</p></details>
 <details open><summary>Do I need my own accounts?</summary><p>Yes. You sign in to each network with the account you already have.</p></details>
