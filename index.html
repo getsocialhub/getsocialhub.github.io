@@ -72,6 +72,12 @@ details p{padding-bottom:20px;color:var(--soft);max-width:40em}
 .buy{display:grid;grid-template-columns:auto 1fr;gap:5vw;align-items:center}
 .buy img{width:clamp(150px,24vw,300px)}
 .buy .say{display:grid;gap:18px;justify-items:start}
+.stores{display:flex;flex-wrap:wrap;gap:16px;margin-top:6px}
+.stores img{width:auto;height:68px}
+.stores a{border-radius:12px}
+.stores a:hover{outline:3px solid var(--pink);outline-offset:4px}
+.soon{height:68px;padding:0 22px;border:2px dashed #ffffffb3;border-radius:12px;display:flex;flex-direction:column;justify-content:center;line-height:1.25}
+.soon span{font-size:15px}.soon b{font-size:19px}
 .price{font-size:clamp(72px,11vw,136px);font-weight:800;line-height:.9;letter-spacing:-.04em}
 footer{background:var(--night);color:#cbc5de;font-size:15px;padding-block:28px}
 footer section{margin-top:28px;padding-top:24px;border-top:1px solid #ffffff33;display:grid;gap:12px}
@@ -90,8 +96,8 @@ footer h2{font-size:24px;color:#fff}footer p{font-size:16px;max-width:44em;overf
 <div class="say">
 <h1>All your social apps. One home.</h1>
 <p>YouTube, TikTok, Instagram, X, Facebook, Discord and Reddit sit side by side. Tap a tile and the site opens inside Social Hub. You can also add any social media site you choose, right alongside the pre-installed ones.</p>
-<a class="btn" href="https://play.google.com/store/apps/details?id=com.socialhub">Get Social Hub for $1.99</a>
-<small>For Android. Pay once, no subscription.</small>
+<a class="btn" href="#buy">Get Social Hub for $1.99</a>
+<small>For Android. Coming soon to iPhone and iPad. Pay once, no subscription.</small>
 <a class="try" href="#tour">Not sure yet? Try the free tour</a>
 </div>
 <div class="trio">
@@ -141,10 +147,10 @@ footer h2{font-size:24px;color:#fff}footer p{font-size:16px;max-width:44em;overf
 </div></section>
 <section class="blue band" id="buy"><div class="in buy">
 <img loading="lazy" src="img/logo.webp" width="640" height="640" alt="Social Hub app icon">
-<div class="say"><h2>Get Social Hub</h2><div class="price">$1.99</div><p class="lead">Seven networks, Mega Post, time limits and privacy locks. Yours after one payment.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.socialhub">Get it on Google Play</a></div>
+<div class="say"><h2>Get Social Hub</h2><div class="price">$1.99</div><p class="lead">Seven networks, Mega Post, time limits and privacy locks. Yours after one payment.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.socialhub"><img src="img/google-play-badge.png" width="564" height="168" alt="Get it on Google Play"></a><div class="soon"><span>Coming soon</span><b>Get it on the App Store</b></div></div></div>
 </div></section>
 </main>
-<footer><div class="in">Network names and logos belong to their owners, who don’t sponsor or endorse Social Hub.
+<footer><div class="in">Network names and logos belong to their owners, who don’t sponsor or endorse Social Hub. Google Play and the Google Play logo are trademarks of Google LLC. App Store is a trademark of Apple Inc.
 <section id="privacy"><h2>Privacy policy for Social Hub</h2>
 <p>Social Hub does not collect your data. It has no ads, analytics or tracking tools of its own.</p>
 <p><b>Device diagnostics.</b> Google Play may give us crash and performance reports from phones that share them with Google. These are technical details, such as the phone model, the Android version and what went wrong. We use them only to fix problems and make the app better.</p>
